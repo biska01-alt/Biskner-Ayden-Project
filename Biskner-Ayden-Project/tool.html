@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Packers Game-Day Workout Planner  Go Pack Go</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <p class="eyebrow">Go Pack Go · Fitness</p>
+            <h1>Packers game day workout planner</h1>
+            <p class="tagline">Build a simple set-by-set warm-up before kickoff.</p>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Packers fan playbook</a>
+                <a href="tool.html" aria-current="page">Game day workout planner</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="content-card tool-card" aria-labelledby="calculator-heading">
+            <h2 id="calculator-heading">Plan your pregame sets</h2>
+            <p>Choose between 1 and 20 sets, then enter 1 to 100 reps per set. <strong>Keep your routine comfortable and save your energy for kickoff.</strong></p>
+            <p>A <abbr title="repetition">rep</abbr> is one full movement; a <q>set</q> is a group of reps before resting.</p>
+
+            <div class="field-group">
+                <label for="sets">Number of sets</label>
+                <input id="sets" name="sets" type="number" min="1" max="20" step="1" inputmode="numeric" aria-describedby="sets-help">
+                <small id="sets-help">Enter a whole number from 1 to 20.</small>
+            </div>
+
+            <div class="field-group">
+                <label for="reps">Reps in each set</label>
+                <input id="reps" name="reps" type="number" min="1" max="100" step="1" inputmode="numeric" aria-describedby="reps-help">
+                <small id="reps-help">Enter a whole number from 1 to 100.</small>
+            </div>
+
+            <div class="field-group">
+                <label for="focus">Pregame pace</label>
+                <select id="focus" name="focus">
+                    <option value="steady">Steady fan warm-up</option>
+                    <option value="strength">Strong start</option>
+                </select>
+            </div>
+
+            <button id="calculate" type="button">Build my game-day plan</button>
+            <section id="results" class="results" aria-live="polite" aria-labelledby="results-heading">
+                <h2 id="results-heading">Your Packers game-day plan</h2>
+                <p>Choose your sets and reps to build a Packers-inspired warm-up.</p>
+            </section>
+        </section>
+
+        <section class="content-card tip-card" aria-labelledby="tip-heading">
+            <h2 id="tip-heading">Keep your pregame routine comfortable</h2>
+            <p><code>sets × reps per set = total reps</code>. Start with a manageable plan, and stop if you feel pain or dizziness.</p>
+            <ul>
+                <li>Rest between sets.</li>
+                <li>Choose a movement you can do with steady form.</li>
+                <li>Hydrate and get ready to cheer for the Green and Gold.</li>
+            </ul>
+            <p>Review the <a href="index.html">Packers fan workout playbook</a> for a simple warm-up routine.</p>
+            <p>Visit the <a href="https://www.packers.com/">official Green Bay Packers website</a> for team news and game-day updates.</p>
+            <p>See the <a href="https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/">NHS strength and flexibility exercise guide</a> for more beginner advice.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Go Pack Go · Packers fan fitness</p>
+        <p><a href="index.html">Return to the Packers fan playbook</a></p>
+    </footer>
+</body>
+</html>

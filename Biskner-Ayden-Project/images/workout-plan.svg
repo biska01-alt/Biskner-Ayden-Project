@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" role="img" aria-labelledby="title description">
+  <title id="title">Three steps for a beginner workout</title>
+  <desc id="description">Three cards show a warm-up, a simple exercise, and a rest break.</desc>
+  <rect width="360" height="260" rx="16" fill="#e8f1eb"/>
+  <rect x="24" y="30" width="312" height="52" rx="10" fill="#ffffff"/>
+  <rect x="24" y="104" width="312" height="52" rx="10" fill="#ffffff"/>
+  <rect x="24" y="178" width="312" height="52" rx="10" fill="#ffffff"/>
+  <circle cx="58" cy="56" r="16" fill="#e4a344"/>
+  <path d="M58 45v12l9 5" fill="none" stroke="#20312b" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="58" cy="130" r="16" fill="#34715a"/>
+  <path d="M49 130h18m-9-9v18" stroke="#ffffff" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="58" cy="204" r="16" fill="#f2c879"/>
+  <path d="M52 204h12" stroke="#20312b" stroke-linecap="round" stroke-width="4"/>
+  <path d="M94 49h190M94 62h145M94 123h190M94 136h145M94 197h190M94 210h145" stroke="#34715a" stroke-linecap="round" stroke-width="7"/>
+</svg>

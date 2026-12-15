@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="title description">
+  <title id="title">Beginner strength training</title>
+  <desc id="description">A person practices a light dumbbell curl beside a green exercise mat.</desc>
+  <rect width="420" height="300" rx="18" fill="#e8f1eb"/>
+  <rect x="215" y="214" width="160" height="34" rx="10" fill="#34715a"/>
+  <circle cx="158" cy="82" r="34" fill="#e4a344"/>
+  <path d="M132 123c18-14 47-14 64 1l17 66h-91z" fill="#34715a"/>
+  <path d="m138 184-19 64h28l25-57m25-8 22 65h-29l-24-54" fill="#183c34"/>
+  <path d="m139 136-44 35m84-35 42-19" fill="none" stroke="#20312b" stroke-linecap="round" stroke-width="16"/>
+  <path d="m85 166-17 8m25-14-17 8m146-61 8-16m8 21 8-16" fill="none" stroke="#20312b" stroke-linecap="round" stroke-width="8"/>
+  <rect x="42" y="217" width="90" height="18" rx="9" fill="#f2c879"/>
+  <circle cx="320" cy="85" r="25" fill="#f2c879"/>
+  <path d="M308 85h24m-12-12v24" stroke="#183c34" stroke-linecap="round" stroke-width="5"/>
+</svg>

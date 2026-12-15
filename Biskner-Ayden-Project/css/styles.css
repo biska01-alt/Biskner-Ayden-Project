@@ -1,0 +1,312 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f6f3;
+    color: #20312b;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.65;
+}
+
+.site-header {
+    background: #183c34;
+    border-bottom: 5px solid #e4a344;
+    color: #ffffff;
+    padding: 2rem 1.25rem 1.25rem;
+}
+
+.header-content,
+main {
+    margin: 0 auto;
+    max-width: 860px;
+}
+
+.eyebrow {
+    color: #f2c879;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin: 0 0 0.4rem;
+    text-transform: uppercase;
+}
+
+h1,
+h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2.4rem;
+    margin: 0;
+}
+
+.tagline {
+    color: #e4eee8;
+    margin: 0.55rem 0 1.25rem;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
+}
+
+nav a {
+    border-bottom: 2px solid transparent;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 0.25rem 0;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible,
+nav a[aria-current="page"] {
+    border-bottom-color: #f2c879;
+    color: #f2c879;
+}
+
+main {
+    padding: 2rem 1.25rem;
+}
+
+.intro-card,
+.content-card {
+    background: #ffffff;
+    border: 1px solid #d5e0d9;
+    border-radius: 12px;
+    margin-bottom: 1.25rem;
+    padding: 1.5rem;
+}
+
+.intro-card {
+    align-items: center;
+    border-left: 6px solid #34715a;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.intro-copy {
+    flex: 1;
+}
+
+.intro-copy h2,
+.content-card h2 {
+    color: #234f40;
+    font-size: 1.65rem;
+    margin: 0 0 0.75rem;
+}
+
+.hero-image {
+    border-radius: 10px;
+    flex: 0 1 270px;
+}
+
+img {
+    display: block;
+    height: auto;
+    max-width: 100%;
+}
+
+.plan-figure {
+    float: right;
+    margin: 0 0 1rem 1.25rem;
+    max-width: 220px;
+}
+
+.plan-figure img {
+    border-radius: 8px;
+}
+
+figcaption,
+.small-note,
+.updated-note,
+.field-group small {
+    color: #4a6056;
+    font-size: 0.9rem;
+}
+
+figcaption {
+    margin-top: 0.4rem;
+}
+
+ol {
+    padding-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.4rem;
+}
+
+a {
+    color: #175c45;
+    font-weight: 700;
+}
+
+a:hover,
+a:focus-visible {
+    color: #8a4b00;
+}
+
+blockquote {
+    border-left: 4px solid #e4a344;
+    color: #3e574b;
+    margin: 1.25rem 0 0;
+    padding: 0.25rem 0 0.25rem 1rem;
+}
+
+blockquote p {
+    margin: 0;
+}
+
+.audio-card {
+    clear: both;
+}
+
+audio {
+    display: block;
+    max-width: 100%;
+    width: 420px;
+}
+
+.updated-note {
+    margin: 0.5rem 0 0;
+    text-align: right;
+}
+
+.tool-card {
+    max-width: 680px;
+}
+
+.field-group {
+    margin: 1.1rem 0;
+}
+
+.field-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 0.35rem;
+}
+
+.field-group input,
+.field-group select {
+    background: #ffffff;
+    border: 1px solid #71877c;
+    border-radius: 6px;
+    color: #20312b;
+    display: block;
+    font: inherit;
+    max-width: 100%;
+    padding: 0.65rem 0.75rem;
+    width: 100%;
+}
+
+.field-group input:focus,
+.field-group select:focus {
+    border-color: #175c45;
+    outline: 3px solid #c7e4d5;
+}
+
+.field-group .is-invalid {
+    border-color: #a32626;
+    outline: 2px solid #f1c7c7;
+}
+
+.field-group small {
+    display: block;
+    margin-top: 0.25rem;
+}
+
+button {
+    background: #1d624b;
+    border: 0;
+    border-radius: 7px;
+    color: #ffffff;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    margin: 0.25rem 0 1.25rem;
+    padding: 0.7rem 1.2rem;
+}
+
+button:hover,
+button:focus-visible {
+    background: #123f30;
+}
+
+button:focus-visible {
+    outline: 3px solid #e4a344;
+    outline-offset: 3px;
+}
+
+.results {
+    background: #f3f6f3;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.results h2 {
+    font-size: 1.35rem;
+}
+
+.results ul {
+    margin-bottom: 0.75rem;
+    padding-left: 1.5rem;
+}
+
+.results-message {
+    margin: 0;
+}
+
+.error-message {
+    color: #8c1d1d;
+    font-weight: 700;
+}
+
+.success-message {
+    color: #234f40;
+    font-weight: 700;
+}
+
+.tip-card {
+    max-width: 680px;
+}
+
+footer {
+    background: #183c34;
+    color: #e4eee8;
+    padding: 1.25rem;
+    text-align: center;
+}
+
+footer p {
+    margin: 0.25rem 0;
+}
+
+footer a {
+    color: #f2c879;
+}
+
+@media (max-width: 620px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .intro-card {
+        align-items: flex-start;
+        flex-direction: column-reverse;
+    }
+
+    .hero-image {
+        flex-basis: auto;
+        width: 100%;
+    }
+
+    .plan-figure {
+        float: none;
+        margin: 0 auto 1rem;
+    }
+}
